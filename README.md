@@ -1,5 +1,5 @@
 <h1 align="center">I'm Toprak</h1>
-<h3 align="center">solo</h3>
+<h3 align="center">solo dev</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
