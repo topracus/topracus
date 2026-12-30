@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="Arial,sans-serif" fill="#f8faff">
+<title>Toprak · Solo developer</title>
+<!-- Palette adapted from Sundown by Shea Wilson, sheawilson.uk -->
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#070f24"/><stop offset=".55" stop-color="#142a55"/><stop offset="1" stop-color="#7d5a5c"/></linearGradient>
+<radialGradient id="haze" cx=".5" cy="1" r=".46" gradientTransform="translate(0 .43) scale(1 .57)"><stop stop-color="#ffad70" stop-opacity=".86"/><stop offset="1" stop-color="#e08a5a" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#98bcff" stop-opacity=".17"/><stop offset="1" stop-color="#182e5c" stop-opacity=".46"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff3d8"/><stop offset="1" stop-color="#ffa56e"/></linearGradient>
+</defs>
+<rect width="1000" height="640" rx="26" fill="url(#sky)"/><rect width="1000" height="640" rx="26" fill="url(#haze)"/>
+<circle cx="15" cy="10" r="0.4" opacity=".2"/>
+<circle cx="292" cy="23" r="0.78" opacity=".3"/>
+<circle cx="569" cy="62" r="1.1600000000000001" opacity=".4"/>
+<circle cx="846" cy="127" r="1.54" opacity=".5"/>
+<circle cx="156" cy="218" r="0.4" opacity=".6"/>
+<circle cx="433" cy="114" r="0.78" opacity=".7"/>
+<circle cx="710" cy="36" r="1.1600000000000001" opacity=".2"/>
+<circle cx="20" cy="205" r="1.54" opacity=".3"/>
+<circle cx="297" cy="179" r="0.4" opacity=".4"/>
+<circle cx="574" cy="179" r="0.78" opacity=".5"/>
+<circle cx="851" cy="205" r="1.1600000000000001" opacity=".6"/>
+<circle cx="161" cy="36" r="1.54" opacity=".7"/>
+<circle cx="438" cy="114" r="0.4" opacity=".2"/>
+<circle cx="715" cy="218" r="0.78" opacity=".3"/>
+<circle cx="25" cy="127" r="1.1600000000000001" opacity=".4"/>
+<circle cx="302" cy="62" r="1.54" opacity=".5"/>
+<circle cx="579" cy="23" r="0.4" opacity=".6"/>
+<circle cx="856" cy="10" r="0.78" opacity=".7"/>
+<circle cx="166" cy="23" r="1.1600000000000001" opacity=".2"/>
+<circle cx="443" cy="62" r="1.54" opacity=".3"/>
+<circle cx="720" cy="127" r="0.4" opacity=".4"/>
+<circle cx="30" cy="218" r="0.78" opacity=".5"/>
+<circle cx="307" cy="114" r="1.1600000000000001" opacity=".6"/>
+<circle cx="584" cy="36" r="1.54" opacity=".7"/>
+<circle cx="861" cy="205" r="0.4" opacity=".2"/>
+<circle cx="171" cy="179" r="0.78" opacity=".3"/>
+<circle cx="448" cy="179" r="1.1600000000000001" opacity=".4"/>
+<circle cx="725" cy="205" r="1.54" opacity=".5"/>
+<circle cx="35" cy="36" r="0.4" opacity=".6"/>
+<circle cx="312" cy="114" r="0.78" opacity=".7"/>
+<circle cx="589" cy="218" r="1.1600000000000001" opacity=".2"/>
+<circle cx="866" cy="127" r="1.54" opacity=".3"/>
+<circle cx="176" cy="62" r="0.4" opacity=".4"/>
+<circle cx="453" cy="23" r="0.78" opacity=".5"/>
+<circle cx="730" cy="10" r="1.1600000000000001" opacity=".6"/>
+<circle cx="40" cy="23" r="1.54" opacity=".7"/>
+<circle cx="317" cy="62" r="0.4" opacity=".2"/>
+<circle cx="594" cy="127" r="0.78" opacity=".3"/>
+<circle cx="871" cy="218" r="1.1600000000000001" opacity=".4"/>
+<circle cx="181" cy="114" r="1.54" opacity=".5"/>
+<circle cx="458" cy="36" r="0.4" opacity=".6"/>
+<circle cx="735" cy="205" r="0.78" opacity=".7"/>
+<circle cx="45" cy="179" r="1.1600000000000001" opacity=".2"/>
+<circle cx="322" cy="179" r="1.54" opacity=".3"/>
+<circle cx="599" cy="205" r="0.4" opacity=".4"/>
+<circle cx="876" cy="36" r="0.78" opacity=".5"/>
+<circle cx="186" cy="114" r="1.1600000000000001" opacity=".6"/>
+<circle cx="463" cy="218" r="1.54" opacity=".7"/>
+<circle cx="740" cy="127" r="0.4" opacity=".2"/>
+<circle cx="50" cy="62" r="0.78" opacity=".3"/>
+<circle cx="327" cy="23" r="1.1600000000000001" opacity=".4"/>
+<circle cx="604" cy="10" r="1.54" opacity=".5"/>
+<circle cx="881" cy="23" r="0.4" opacity=".6"/>
+<g font-family="monospace" font-size="17" letter-spacing="3" fill="#bfd7ff"><text x="54" y="64">@TOPRACUS</text><text x="947" y="64" text-anchor="end">SOLO DEVELOPER</text></g>
+<text x="49" y="169" font-size="94" font-weight="700" letter-spacing="-5">Toprak<tspan fill="#ffb583">.</tspan></text>
+<text x="55" y="213" fill="#d9e6ff" font-size="24">I build web apps, desktop tools and games.</text>
+<g transform="translate(860 157)" stroke="#c2d9ff" fill="none"><circle r="66" opacity=".22"/><circle r="83" stroke-dasharray="2 8" opacity=".38"/><ellipse rx="107" ry="30" transform="rotate(-25)" opacity=".55"/><circle r="41" fill="url(#sun)" stroke="none"/><circle cx="77" cy="-57" r="5" fill="white"/></g>
+<g transform="translate(52 268)">
+<rect width="438" height="160" rx="22" fill="url(#glass)" stroke="#fff" stroke-opacity=".19"/>
+<g transform="translate(28 26)" fill="none" stroke="#ffc195" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M11 5H32Q39 5 41 17L44 31Q44 41 32 29H11Q-2 41 0 30L3 16Q5 5 11 5ZM9 17H19M14 12V22M29 19h1M34 14h1"/></g>
+<text x="406" y="51" text-anchor="end" font-family="monospace" font-size="16" fill="#c8dcff" letter-spacing="2">PROJECT 01</text>
+<text x="27" y="124" font-size="34" font-weight="bold" letter-spacing="-1">Pokémon Game</text><rect x="363" y="94" width="48" height="38" rx="12" fill="#ffffff" fill-opacity=".1"/><text x="387" y="120" text-anchor="middle" font-size="21">C</text></g>
+<g transform="translate(510 268)">
+<rect width="438" height="160" rx="22" fill="url(#glass)" stroke="#fff" stroke-opacity=".19"/>
+<g transform="translate(28 26)" fill="none" stroke="#ffc195" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect width="36" height="36" rx="9"/><path d="M10 10h.5 M18 18h.5 M26 26h.5" stroke-width="5"/></g>
+<text x="406" y="51" text-anchor="end" font-family="monospace" font-size="16" fill="#c8dcff" letter-spacing="2">PROJECT 02</text>
+<text x="27" y="124" font-size="34" font-weight="bold" letter-spacing="-1">Make a Guess</text><rect x="363" y="94" width="48" height="38" rx="12" fill="#ffffff" fill-opacity=".1"/><text x="387" y="120" text-anchor="middle" font-size="21">C</text></g>
+<rect x="52" y="451" width="896" height="84" rx="21" fill="#101f42" fill-opacity=".52" stroke="#fff" stroke-opacity=".2"/>
+<text x="81" y="500" font-family="monospace" font-size="17" letter-spacing="2" fill="#ffc89d">STACK</text>
+<text x="188" y="501" font-size="22" textLength="723" lengthAdjust="spacing" fill="#f2f6ff">C&#160;&#160; C++&#160;&#160; C#&#160;&#160; Python&#160;&#160; TypeScript&#160;&#160; React&#160;&#160; Next.js&#160;&#160; Electron</text>
+<path d="M445 640 A57 57 0 0 1 555 640Z" fill="url(#sun)"/>
+<path d="M52 598H948" stroke="#ffdbc4" stroke-opacity=".4"/>
+<g font-size="19" font-weight="bold"><text x="55" y="582">X&#160;&#160;@axsitoshi</text><text x="945" y="582" text-anchor="end">Discord&#160;&#160;nokta10</text></g>
+</svg>
