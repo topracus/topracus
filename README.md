@@ -9,9 +9,7 @@
 
 ### I’m Toprak
 
-I’m a solo developer building web and desktop applications.
-
-I’m especially interested in image and video processing, from upscaling a single frame to playing back a whole clip in real time.
+I’m a solo developer building web and desktop applications. Specially interested in image and video processing, from upscaling a single frame to playing back a whole clip in real time.
 
 <br clear="left">
 
