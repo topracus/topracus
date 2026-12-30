@@ -7,9 +7,9 @@
 
 <img align="left" width="21%" alt="" src="https://api.iconify.design/game-icons/brain.svg?color=%23bac1c8">
 
-### Hey there! I’m Toprak
+### I’m Toprak
 
-I’m a solo developer working on web apps, desktop tools and small games. I like dark interfaces and simple layouts.
+I’m a solo developer building web and desktop applications.
 
 I’m especially interested in image and video processing, from upscaling a single frame to playing back a whole clip in real time.
 
