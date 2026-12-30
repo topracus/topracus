@@ -1,4 +1,4 @@
-<img width="100%" src="./nocturne.svg" alt="Toprak · Solo developer — blue butterflies at night">
+<img width="100%" src="./nocturne.svg" alt="Toprak · Solo developer">
 
 <div align="center">
 
