@@ -15,42 +15,12 @@ I’m a solo developer building web and desktop applications. Specially interest
 
 ---
 
-<img align="right" width="17%" alt="" src="https://api.iconify.design/game-icons/flame.svg?color=%23bac1c8">
-
 ### Top Projects
 
-<a href="https://github.com/topracus/PokemonGame"><img alt="PokemonGame" src="https://img.shields.io/badge/PokemonGame-080a0e?style=for-the-badge&logo=github&logoColor=eceff3"></a> &nbsp; A Pokémon game written in C.
-
-<a href="https://github.com/topracus/Make_a_guess"><img alt="Make a Guess" src="https://img.shields.io/badge/Make%20a%20Guess-080a0e?style=for-the-badge&logo=github&logoColor=eceff3"></a> &nbsp; A guessing game written in C.
-
-<br clear="right">
+Coming soon
 
 <h2 align="center">Connect</h2>
 
 <p align="center">
 <a href="https://github.com/topracus"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-080a0e?style=for-the-badge&logo=github&logoColor=eceff3"></a> <a href="https://twitter.com/axsitoshi"><img alt="axsitoshi" src="https://img.shields.io/badge/axsitoshi-080a0e?style=for-the-badge&logo=x&logoColor=eceff3"></a> <img alt="Discord: nokta10" src="https://img.shields.io/badge/nokta10-080a0e?style=for-the-badge&logo=discord&logoColor=eceff3">
 </p>
-
-> **Web** · TypeScript, React, Next.js  
-> **Desktop** · Electron, C#, .NET  
-> **Games** · C, C++
-
-<details>
-<summary>Full tech stack</summary>
-
-**Languages** &nbsp; C · C++ · C# · Java · Python · PHP · JavaScript · TypeScript
-
-**Web** &nbsp; HTML · CSS · React · Next.js · Vue · Tailwind CSS · Bootstrap
-
-**Apps & infrastructure** &nbsp; Electron · .NET · Flask · Docker · MySQL · SQL Server
-
-<br>
-
-
-<img src="https://komarev.com/ghpvc/?username=topracus&label=Profile%20views&color=303b46&style=flat" alt="Profile views">
-
-</details>
-
-<h2 align="center">Contribution</h2>
-
-<img width="100%" alt="Toprak’s contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=topracus&bg_color=0d1117&color=a3b0bc&line=c9d2db&point=ffffff&area=true&area_color=465766&hide_border=true&hide_title=true&radius=0">
