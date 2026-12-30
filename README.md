@@ -1,4 +1,4 @@
-<img width="100%" src="./nocturne.svg" alt="Toprak · Solo developer">
+<img width="100%" src="https://raw.githubusercontent.com/topracus/topracus/4c8c7417467d58ab507c69d9db3df24c0ac12945/nocturne.svg" alt="Toprak · Solo developer">
 
 <div align="center">
 
