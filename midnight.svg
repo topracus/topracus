@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="536" viewBox="0 0 960 536" fill="#e7ebec" font-family="Arial,sans-serif">
+<title>Toprak — Solo developer</title>
+<defs>
+<linearGradient id="night" x2="0" y2="1"><stop stop-color="#0c161f"/><stop offset=".48" stop-color="#090e14"/><stop offset="1" stop-color="#030507"/></linearGradient>
+<radialGradient id="mist" cx=".55" cy="0" r=".65"><stop stop-color="#455461" stop-opacity=".36"/><stop offset="1" stop-color="#233749" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="960" height="536" fill="url(#night)"/><rect width="960" height="536" fill="url(#mist)"/>
+<g text-anchor="middle"><text x="480" y="80" font-family="Georgia,serif" font-weight="bold" font-size="62" letter-spacing="-2">Toprak</text>
+<text x="480" y="119" font-family="monospace" font-size="16" fill="#b0bec7" letter-spacing="5">SOLO DEVELOPER</text>
+<text x="480" y="170" font-size="23">I build web apps, desktop tools and games.</text></g>
+<g stroke="#93a8b9" stroke-opacity=".23"><path d="M60 212H900M60 392H900"/></g>
+<g font-family="monospace" font-size="16" letter-spacing="3" fill="#b9a3a3"><text x="60" y="265">PROJECTS</text><text x="60" y="449">TOOLKIT</text></g>
+<g font-size="27" font-weight="bold"><text x="286" y="266">Pokémon Game</text><text x="286" y="339">Make a Guess</text></g>
+<g font-size="19" font-family="monospace" text-anchor="end" fill="#a9bac5"><text x="900" y="265">C</text><text x="900" y="338">C</text></g>
+<path d="M286 298H900" stroke="#ffffff" stroke-opacity=".09"/>
+<g font-size="22" fill="#ced6dc"><text x="286" y="450">C　 C++　 C#　 Python　 TypeScript</text><text x="286" y="493">React　 Next.js　 Electron　 Docker</text></g>
+</svg>
