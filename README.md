@@ -5,8 +5,6 @@
 
 <h2 align="center">Know About Me</h2>
 
-<img align="left" width="21%" alt="" src="https://api.iconify.design/game-icons/brain.svg?color=%23bac1c8">
-
 ### I’m Toprak
 
 I’m a solo developer building web and desktop applications. Specially interested in image and video processing, from upscaling a single frame to playing back a whole clip in real time.
@@ -22,5 +20,5 @@ Coming soon
 <h2 align="center">Connect</h2>
 
 <p align="center">
-<a href="https://github.com/topracus"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-080a0e?style=for-the-badge&logo=github&logoColor=eceff3"></a> <a href="https://twitter.com/axsitoshi"><img alt="axsitoshi" src="https://img.shields.io/badge/axsitoshi-080a0e?style=for-the-badge&logo=x&logoColor=eceff3"></a> <img alt="Discord: nokta10" src="https://img.shields.io/badge/nokta10-080a0e?style=for-the-badge&logo=discord&logoColor=eceff3">
+<a href="https://github.com/topracus"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-080a0e?style=for-the-badge&logo=github&logoColor=eceff3"></a> <a href="https://twitter.com/axsitoshi"><img alt="axsitoshi" src="https://img.shields.io/badge/axsitoshi-080a0e?style=for-the-badge&logo=x&logoColor=eceff3"></a> <img alt="Discord: topracus" src="https://img.shields.io/badge/nokta10-080a0e?style=for-the-badge&logo=discord&logoColor=eceff3">
 </p>
